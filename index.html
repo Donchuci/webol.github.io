@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Webol - Transformamos negocios locales en marcas digitales que venden. Diseño web, embudos de conversión, SEO y automatización de marketing para PYMES.">
+    <meta name="keywords" content="diseño web, marketing digital, embudos de venta, SEO, automatización, PYMES, Webol">
+    <meta name="author" content="Webol">
+    <title>Webol — Transformamos negocios locales en marcas digitales que venden</title>
+
+    <!-- Favicon (inline SVG as data URI) -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%2314938B'/%3E%3Cpath d='M25 30 L25 60 Q25 68 33 68 L37 68 Q42 68 44 60 L50 40 L56 60 Q58 68 63 68 L67 68 Q75 68 75 60 L75 30' stroke='white' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='72' cy='52' r='10' fill='%2314938B' stroke='white' stroke-width='6'/%3E%3C/svg%3E">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo" aria-label="Webol - Inicio">
+                <img src="images/logo.png" alt="Webol" class="nav-logo-img">
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#resultados" class="nav-link">Resultados</a></li>
+                <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#contacto" class="btn btn-primary nav-cta">Empezar Ahora →</a></li>
+            </ul>
+
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#resultados" class="nav-link">Resultados</a>
+        <a href="#proceso" class="nav-link">Proceso</a>
+        <a href="#testimonios" class="nav-link">Testimonios</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#contacto" class="btn btn-primary">Empezar Ahora →</a>
+    </div>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-gradient-2"></div>
+            <div class="particles-container" id="particles"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-label">
+                    🚀 Ecosistemas digitales que convierten
+                </div>
+
+                <h1 class="hero-title">
+                    Transformamos negocios en <span class="gradient-text">marcas digitales</span> que venden
+                </h1>
+
+                <p class="hero-subtitle">
+                    Diseñamos páginas web optimizadas para conversión, integradas con embudos y automatizaciones que
+                    transforman tráfico en clientes reales para tu negocio.
+                </p>
+
+                <div class="hero-ctas">
+                    <a href="#contacto" class="btn btn-primary cta-btn" id="heroCta">
+                        Solicitar Diagnóstico Gratis
+                        <span class="btn-icon">→</span>
+                    </a>
+                    <a href="#servicios" class="btn btn-secondary">
+                        Ver Servicios
+                        <span class="btn-icon">↓</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-number" data-target="200">0</div>
+                        <div class="hero-stat-label">Proyectos Completados</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number" data-target="95">0</div>
+                        <div class="hero-stat-label">% Satisfacción</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number" data-target="3">0</div>
+                        <div class="hero-stat-label">x ROI Promedio</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-visual-glow"></div>
+                <img src="images/hero_visual.png" alt="Webol - Ecosistemas digitales estratégicos"
+                    class="hero-visual-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SOCIAL PROOF ===== -->
+    <section class="social-proof">
+        <div class="container">
+            <p class="social-proof-label">Empresas que confían en Webol para crecer digitalmente</p>
+            <div class="clients-logos">
+                <div class="client-logo reveal">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                    </svg>
+                    TechFlow
+                </div>
+                <div class="client-logo reveal reveal-delay-1">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M8 14s1.5 2 4 2 4-2 4-2" stroke="#000" fill="none" stroke-width="1.5" />
+                        <circle cx="9" cy="9" r="1.5" fill="#000" />
+                        <circle cx="15" cy="9" r="1.5" fill="#000" />
+                    </svg>
+                    HappyBrand
+                </div>
+                <div class="client-logo reveal reveal-delay-2">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 3h18v18H3zM9 9h6v6H9z" />
+                    </svg>
+                    CubeMedia
+                </div>
+                <div class="client-logo reveal reveal-delay-3">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L1 21h22L12 2zm0 5l7 12H5l7-12z" />
+                    </svg>
+                    PrismDigital
+                </div>
+                <div class="client-logo reveal reveal-delay-4">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                    </svg>
+                    VerdeShop
+                </div>
+                <div class="client-logo reveal reveal-delay-5">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                    </svg>
+                    StarLocal
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">⚡ Nuestros Servicios</div>
+                <h2 class="section-title">Soluciones digitales integrales<br>para <span class="gradient-text">hacer
+                        crecer tu negocio</span></h2>
+                <p class="section-subtitle">Cada servicio está diseñado para maximizar conversiones y transformar
+                    visitantes en clientes reales.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Diseño Web -->
+                <div class="service-card-flip reveal reveal-delay-1" data-flip>
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <img src="images/service_1.png" alt="Diseño Web Profesional" class="service-image"
+                                loading="lazy">
+                            <div class="service-overlay">
+                                <span class="service-number">01</span>
+                                <h3 class="service-title-front">Diseño Web Profesional</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back">
+                            <div class="service-icon-back">🌐</div>
+                            <h3 class="service-title-back">Diseño Web Profesional</h3>
+                            <p class="service-description">Sitios web modernos, rápidos y optimizados para convertir
+                                visitantes en clientes. Diseño responsivo y experiencia de usuario premium.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">WordPress</span>
+                                <span class="feature-tag">Landing Pages</span>
+                                <span class="feature-tag">E-commerce</span>
+                                <span class="feature-tag">Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2: Embudos de Venta -->
+                <div class="service-card-flip reveal reveal-delay-2" data-flip>
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <img src="images/service_2.png" alt="Embudos de Conversión" class="service-image"
+                                loading="lazy">
+                            <div class="service-overlay">
+                                <span class="service-number">02</span>
+                                <h3 class="service-title-front">Embudos de Conversión</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back">
+                            <div class="service-icon-back">🎯</div>
+                            <h3 class="service-title-back">Embudos de Conversión</h3>
+                            <p class="service-description">Diseñamos embudos de venta estratégicos que guían a tus
+                                visitantes desde el descubrimiento hasta la compra.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Lead Magnets</span>
+                                <span class="feature-tag">Opt-in Pages</span>
+                                <span class="feature-tag">Upsells</span>
+                                <span class="feature-tag">Seguimiento</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3: SEO -->
+                <div class="service-card-flip reveal reveal-delay-3" data-flip>
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <img src="images/service_3.png" alt="SEO y Posicionamiento" class="service-image"
+                                loading="lazy">
+                            <div class="service-overlay">
+                                <span class="service-number">03</span>
+                                <h3 class="service-title-front">SEO & Posicionamiento</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back">
+                            <div class="service-icon-back">📈</div>
+                            <h3 class="service-title-back">SEO & Posicionamiento</h3>
+                            <p class="service-description">Posicionamos tu web en los primeros resultados de Google para
+                                que tus clientes te encuentren de forma orgánica.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">SEO On-Page</span>
+                                <span class="feature-tag">Keywords</span>
+                                <span class="feature-tag">Link Building</span>
+                                <span class="feature-tag">Analytics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4: Automatización -->
+                <div class="service-card-flip reveal reveal-delay-4" data-flip>
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <img src="images/service_4.png" alt="Automatización de Marketing" class="service-image"
+                                loading="lazy">
+                            <div class="service-overlay">
+                                <span class="service-number">04</span>
+                                <h3 class="service-title-front">Automatización</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back">
+                            <div class="service-icon-back">⚙️</div>
+                            <h3 class="service-title-back">Automatización de Marketing</h3>
+                            <p class="service-description">Automatizamos tus procesos de captación y seguimiento para
+                                que tu negocio venda incluso mientras duermes.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Email Marketing</span>
+                                <span class="feature-tag">CRM</span>
+                                <span class="feature-tag">Chatbots</span>
+                                <span class="feature-tag">Workflows</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5: Estrategia Digital -->
+                <div class="service-card-flip reveal reveal-delay-5" data-flip>
+                    <div class="service-card-inner">
+                        <div class="service-card-front"
+                            style="background: linear-gradient(135deg, rgba(20,147,139,0.15) 0%, rgba(20,147,139,0.05) 100%); display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                            <div
+                                style="font-size: 5rem; margin-bottom: 16px; filter: drop-shadow(0 0 20px rgba(20,147,139,0.5));">
+                                🧭</div>
+                            <div class="service-overlay"
+                                style="position: relative; background: none; text-align: center;">
+                                <span class="service-number">05</span>
+                                <h3 class="service-title-front">Estrategia Digital</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back">
+                            <div class="service-icon-back">🧭</div>
+                            <h3 class="service-title-back">Estrategia Digital</h3>
+                            <p class="service-description">Desarrollamos un plan digital a medida con objetivos claros,
+                                KPIs y una hoja de ruta para escalar tu negocio online.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Roadmap Digital</span>
+                                <span class="feature-tag">KPIs</span>
+                                <span class="feature-tag">Competencia</span>
+                                <span class="feature-tag">Consultoría</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6: Branding & Redes -->
+                <div class="service-card-flip reveal reveal-delay-6" data-flip>
+                    <div class="service-card-inner">
+                        <div class="service-card-front"
+                            style="background: linear-gradient(135deg, rgba(20,147,139,0.15) 0%, rgba(20,147,139,0.05) 100%); display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                            <div
+                                style="font-size: 5rem; margin-bottom: 16px; filter: drop-shadow(0 0 20px rgba(20,147,139,0.5));">
+                                🎨</div>
+                            <div class="service-overlay"
+                                style="position: relative; background: none; text-align: center;">
+                                <span class="service-number">06</span>
+                                <h3 class="service-title-front">Branding & Redes</h3>
+                            </div>
+                        </div>
+                        <div class="service-card-back">
+                            <div class="service-icon-back">🎨</div>
+                            <h3 class="service-title-back">Branding & Redes Sociales</h3>
+                            <p class="service-description">Construimos una identidad visual profesional y gestionamos
+                                tus redes sociales para amplificar tu presencia digital.</p>
+                            <div class="service-features">
+                                <span class="feature-tag">Identidad Visual</span>
+                                <span class="feature-tag">Social Media</span>
+                                <span class="feature-tag">Contenido</span>
+                                <span class="feature-tag">Campañas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SHOWCASE / DASHBOARD SECTION ===== -->
+    <section class="showcase" id="resultados">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">📊 Resultados Reales</div>
+                <h2 class="section-title">Métricas que demuestran <span class="gradient-text">resultados
+                        tangibles</span></h2>
+                <p class="section-subtitle">Nuestros clientes ven mejoras medibles en sus negocios desde el primer mes.
+                </p>
+            </div>
+
+            <div class="showcase-visual reveal">
+                <div class="showcase-browser-bar">
+                    <span class="browser-dot red"></span>
+                    <span class="browser-dot yellow"></span>
+                    <span class="browser-dot green"></span>
+                    <span class="browser-url">dashboard.webol.com/analytics</span>
+                </div>
+                <div class="showcase-dashboard">
+                    <div class="stat-card">
+                        <div class="stat-icon">🌐</div>
+                        <div class="stat-value" data-target="450">0</div>
+                        <div class="stat-name">Webs Entregadas</div>
+                        <div class="stat-change">↑ +28% este año</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📈</div>
+                        <div class="stat-value" data-target="340" data-suffix="%">0</div>
+                        <div class="stat-name">Aumento Conversión</div>
+                        <div class="stat-change">↑ +45% promedio</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-value" data-target="12" data-suffix="K">0</div>
+                        <div class="stat-name">Leads Generados</div>
+                        <div class="stat-change">↑ +62% mensual</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-value" data-target="4.9">0</div>
+                        <div class="stat-name">Rating Promedio</div>
+                        <div class="stat-change">↑ 150+ reviews</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROCESS SECTION ===== -->
+    <section class="process" id="proceso">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">🔄 Nuestro Proceso</div>
+                <h2 class="section-title">De la idea al <span class="gradient-text">resultado en 4 pasos</span></h2>
+                <p class="section-subtitle">Un proceso probado y optimizado para entregar resultados rápidos y
+                    efectivos.</p>
+            </div>
+
+            <div class="process-timeline">
+                <div class="process-step reveal reveal-delay-1">
+                    <div class="process-number">1</div>
+                    <h3>Diagnóstico</h3>
+                    <p>Analizamos tu negocio, competencia y oportunidades digitales para crear una estrategia
+                        personalizada.</p>
+                </div>
+                <div class="process-step reveal reveal-delay-2">
+                    <div class="process-number">2</div>
+                    <h3>Diseño Estratégico</h3>
+                    <p>Creamos wireframes y prototipos enfocados en conversión con tu identidad visual.</p>
+                </div>
+                <div class="process-step reveal reveal-delay-3">
+                    <div class="process-number">3</div>
+                    <h3>Desarrollo & Test</h3>
+                    <p>Construimos tu ecosistema digital con las mejores herramientas y lo probamos exhaustivamente.</p>
+                </div>
+                <div class="process-step reveal reveal-delay-4">
+                    <div class="process-number">4</div>
+                    <h3>Lanzamiento & Crecimiento</h3>
+                    <p>Publicamos, monitoreamos métricas y optimizamos continuamente para máximo rendimiento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <section class="testimonials" id="testimonios">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">💬 Testimonios</div>
+                <h2 class="section-title">Lo que dicen nuestros <span class="gradient-text">clientes satisfechos</span>
+                </h2>
+                <p class="section-subtitle">Cada proyecto es una historia de transformación digital con resultados
+                    reales.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal reveal-delay-1">
+                    <div class="testimonial-quote-mark">"</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Webol transformó mi negocio local en una marca digital que ahora genera
+                        el triple de leads. La web que crearon supera todo lo que imaginé. ¡Resultados desde la primera
+                        semana!</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MC</div>
+                        <div>
+                            <div class="testimonial-name">María Castillo</div>
+                            <div class="testimonial-role">CEO, Estética Bella Luna</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal reveal-delay-2">
+                    <div class="testimonial-quote-mark">"</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Pasamos de depender solo de Instagram a tener un sistema digital
+                        completo. Los embudos de Webol nos generan ventas automáticas todos los días. Inversión que se
+                        paga sola.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">RG</div>
+                        <div>
+                            <div class="testimonial-name">Roberto García</div>
+                            <div class="testimonial-role">Fundador, GymForce</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <div class="testimonial-quote-mark">"</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Mi consultorio dental creció un 200% en pacientes después de trabajar
+                        con Webol. SEO, web y automatización: todo funciona como reloj suizo. Son los mejores.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">LP</div>
+                        <div>
+                            <div class="testimonial-name">Dr. Luis Paredes</div>
+                            <div class="testimonial-role">Director, Clínica Dental Sonríe</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-container reveal">
+                    <div class="about-image-glow"></div>
+                    <img src="images/hero_visual.png" alt="Webol - Equipo de trabajo" class="about-image"
+                        loading="lazy">
+                </div>
+
+                <div class="about-content reveal">
+                    <div class="section-label">🏢 Sobre Webol</div>
+                    <h2 class="section-title">No somos otra agencia.<br><span class="gradient-text">Somos tu socio
+                            digital.</span></h2>
+                    <p class="about-text">En Webol creemos que cada negocio local merece una presencia digital de primer
+                        nivel. No nos limitamos a crear webs bonitas — construimos ecosistemas digitales estratégicos
+                        que generan resultados medibles.</p>
+                    <p class="about-text">Nuestro equipo combina diseño, tecnología y marketing para crear soluciones
+                        que transforman visitantes en clientes reales. Porque tu éxito digital es nuestro éxito.</p>
+
+                    <div class="about-highlights">
+                        <div class="about-highlight">
+                            <span class="about-highlight-icon">🎯</span>
+                            <span class="about-highlight-text">Enfoque en conversión</span>
+                        </div>
+                        <div class="about-highlight">
+                            <span class="about-highlight-icon">⚡</span>
+                            <span class="about-highlight-text">Entrega rápida</span>
+                        </div>
+                        <div class="about-highlight">
+                            <span class="about-highlight-icon">📊</span>
+                            <span class="about-highlight-text">Datos y métricas</span>
+                        </div>
+                        <div class="about-highlight">
+                            <span class="about-highlight-icon">🤝</span>
+                            <span class="about-highlight-text">Soporte continuo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT / CTA SECTION ===== -->
+    <section class="cta-section" id="contacto">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="contact-grid reveal">
+                <!-- Left: CTA Text -->
+                <div class="contact-text">
+                    <div class="section-label">🚀 Empieza Hoy</div>
+                    <h2>¿Listo para transformar tu negocio en una <span class="gradient-text">marca digital que
+                            vende</span>?</h2>
+                    <p class="contact-description">Déjanos tus datos y recibe un diagnóstico digital gratuito.
+                        Analizamos tu situación actual y te mostramos exactamente cómo hacer crecer tu negocio online.
+                    </p>
+
+                    <div class="contact-benefits">
+                        <div class="contact-benefit">
+                            <span class="contact-benefit-icon">✅</span>
+                            <span>Diagnóstico 100% gratuito</span>
+                        </div>
+                        <div class="contact-benefit">
+                            <span class="contact-benefit-icon">⚡</span>
+                            <span>Respuesta en menos de 24h</span>
+                        </div>
+                        <div class="contact-benefit">
+                            <span class="contact-benefit-icon">🔒</span>
+                            <span>Tus datos están seguros</span>
+                        </div>
+                        <div class="contact-benefit">
+                            <span class="contact-benefit-icon">🎯</span>
+                            <span>Sin compromiso, sin spam</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <h3 class="form-title">📩 Solicita tu Diagnóstico Gratis</h3>
+                        <p class="form-subtitle">Completa el formulario y un especialista te contactará.</p>
+
+                        <div class="form-group">
+                            <label for="contactName" class="form-label">Nombre completo</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                        <circle cx="12" cy="7" r="4" />
+                                    </svg>
+                                </span>
+                                <input type="text" id="contactName" name="name" class="form-input"
+                                    placeholder="Ej: Juan Pérez" required autocomplete="name">
+                            </div>
+                            <span class="form-error" id="nameError">Por favor ingresa tu nombre</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail" class="form-label">Correo electrónico</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                    </svg>
+                                </span>
+                                <input type="email" id="contactEmail" name="email" class="form-input"
+                                    placeholder="tu@correo.com" required autocomplete="email">
+                            </div>
+                            <span class="form-error" id="emailError">Por favor ingresa un correo válido</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactPhone" class="form-label">Teléfono / WhatsApp</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                    </svg>
+                                </span>
+                                <input type="tel" id="contactPhone" name="phone" class="form-input"
+                                    placeholder="+58 412 123 4567" required autocomplete="tel">
+                            </div>
+                            <span class="form-error" id="phoneError">Por favor ingresa tu número de teléfono</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit-btn" id="formSubmitBtn">
+                            <span class="btn-text">Solicitar Diagnóstico Gratis</span>
+                            <span class="btn-loading" style="display:none;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" class="spinner">
+                                    <circle cx="12" cy="12" r="10" stroke-opacity="0.25" />
+                                    <path d="M12 2a10 10 0 0 1 10 10" stroke-linecap="round" />
+                                </svg>
+                                Enviando...
+                            </span>
+                            <span class="btn-icon">→</span>
+                        </button>
+
+                        <p class="form-privacy">🔒 Tu información está protegida. No compartimos tus datos con terceros.
+                        </p>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div class="form-success" id="formSuccess" style="display:none;">
+                        <div class="success-icon">🎉</div>
+                        <h3>¡Mensaje Enviado!</h3>
+                        <p>Gracias por tu interés. Un especialista de Webol te contactará en menos de 24 horas para
+                            agendar tu diagnóstico digital gratuito.</p>
+                        <a href="https://wa.me/1234567890?text=Hola, acabo de solicitar un diagnóstico digital"
+                            target="_blank" class="btn btn-secondary" style="margin-top: 16px;">
+                            💬 También escríbenos por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <img src="images/logo.png" alt="Webol" class="nav-logo-img footer-logo-img">
+                    </a>
+                    <p>Transformamos negocios locales en marcas digitales que venden. Ecosistemas digitales estratégicos
+                        para emprendedores y PYMES.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="5" />
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20 2H4a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM8 19H5V10h3v9zM6.5 8.5A1.5 1.5 0 1 1 8 7a1.5 1.5 0 0 1-1.5 1.5zM19 19h-3v-4.5c0-1.4-.5-2.5-1.8-2.5-1 0-1.6.7-1.9 1.3-.1.2-.1.5-.1.8V19h-3V10h3v1.3a3.2 3.2 0 0 1 2.9-1.6c2.1 0 3.7 1.4 3.7 4.3V19z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="WhatsApp">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Diseño Web</a></li>
+                        <li><a href="#servicios">Embudos de Venta</a></li>
+                        <li><a href="#servicios">SEO & Posicionamiento</a></li>
+                        <li><a href="#servicios">Automatización</a></li>
+                        <li><a href="#servicios">Estrategia Digital</a></li>
+                        <li><a href="#servicios">Branding</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#nosotros">Sobre Nosotros</a></li>
+                        <li><a href="#proceso">Cómo Trabajamos</a></li>
+                        <li><a href="#resultados">Resultados</a></li>
+                        <li><a href="#testimonios">Testimonios</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Casos de Éxito</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="#contacto">Diagnóstico Gratis</a></li>
+                        <li><a href="mailto:hola@webol.com">hola@webol.com</a></li>
+                        <li><a href="#">WhatsApp</a></li>
+                        <li><a href="#">Agenda una Llamada</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 <a href="#">Webol</a>. Todos los derechos reservados.</p>
+                <p>Hecho con 💚 para negocios que quieren crecer</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
